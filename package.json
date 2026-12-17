@@ -1,0 +1,10 @@
+{
+  "name": "my-yonz",
+  "version": "1.0.0",
+  "description": "Word Love Code website for my.yonz.cloud",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "license": "MIT"
+}

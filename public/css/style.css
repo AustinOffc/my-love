@@ -1,0 +1,85 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,
+body {
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  background: #000;
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+canvas {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+#canvas-matrix {
+  z-index: 1;
+}
+
+#pinkboard {
+  z-index: 2;
+  opacity: 0;
+  transition: opacity 1.2s ease;
+}
+
+#pinkboard.visible {
+  opacity: 1;
+}
+
+.canvas {
+  z-index: 3;
+  pointer-events: none;
+}
+
+.namebox {
+  position: fixed;
+  inset: 0;
+  z-index: 4;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5em;
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity 1.5s ease;
+  padding: 0 24px;
+}
+
+.namebox.visible {
+  opacity: 1;
+}
+
+.namebox h1 {
+  color: #ffffff;
+  font-size: clamp(1.15rem, 2.8vw, 2.25rem);
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  text-align: center;
+  white-space: nowrap;
+  text-shadow:
+    0 0 10px rgba(255, 130, 180, 0.75),
+    0 0 22px rgba(234, 128, 176, 0.45);
+}
+
+.namebox h2 {
+  color: #ffd3e6;
+  font-size: clamp(0.95rem, 2.2vw, 1.75rem);
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-align: center;
+  white-space: nowrap;
+  text-shadow:
+    0 0 10px rgba(255, 130, 180, 0.75),
+    0 0 22px rgba(234, 128, 176, 0.45);
+}
